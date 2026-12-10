@@ -463,7 +463,7 @@ host/
   provision_key.py          # generator kluczy secrets.h [stub TODO]
   plot_metrics.py           # parser CSV + wykresy [stub TODO]
   replay_attack.py          # test replay offline [stub TODO]
-Opis v1.pdf                 # opis wstępny projektu
+prezentacja.pdf             # prezentacja śródokresowa (slajdy)
 WRITEUP.md                  # ten dokument
 README.md
 ```
